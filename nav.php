@@ -112,10 +112,9 @@
         padding: 15px 0;
       }
 
-      .nav-menu {git remote -v
-
+      .nav-menu {
         flex-direction: column;
-
+        
         gap: 15px;
       }
 
